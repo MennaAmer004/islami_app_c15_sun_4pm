@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import '../asset_manager.dart';
 import '../color_manager.dart';
 import 'hadith_details.dart';
